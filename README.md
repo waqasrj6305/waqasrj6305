@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Waqas 👋
 
-<!--
-**waqasrj6305/waqasrj6305** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Java / SQL backend developer for finance and ERP systems.**
 
-Here are some ideas to get you started:
+I build and maintain the finance side of enterprise software: General Ledger postings and reversals, receivables, installment plans, customer ledgers and financial reports, with Java and Oracle SQL.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔨 Currently: rebuilding a 125-screen Real Estate ERP in **Java 21, Spring Boot 3, JPA/Hibernate, Oracle/PostgreSQL**
+- 🗄️ Strong in: Oracle SQL, data verification, tracing business logic through code and data
+- 📚 Learning now: advanced SQL (window functions, indexes, query plans) and core Java
+- 📍 Islamabad, Pakistan · open to backend roles in fintech, banking, leasing and ERP
+
+**Stack:** Java · Spring Boot · JPA/Hibernate · Oracle · PostgreSQL · SQL Server · JasperReports · Maven · Git
+
+🔗 [LinkedIn](https://www.linkedin.com/in/waqas-naeem-0938031b2/)
